@@ -25,7 +25,7 @@ Command | Description | Status
 /info/raspberrypi | get all pin data type, labels, and value | 
 /inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number | 
 /calibrate | help/guide on how to use this | 
-/calibrate/all | calibrate all joint and track in 1 go |  half, dont use, it break
+/calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
 /calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
 /calibrate/j1 | calibrate all J1 only | yes
 /calibrate/j2 | same as above with J2 | yes 
@@ -37,7 +37,7 @@ Command | Description | Status
 /servo | provide list of available servo in system | dummy
 /servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work
 /move_j | provide guide how to use this api | dummy
-/move_j/j1?degree=__n__ | rotate J1 into __n__ degree | yes
+/move_j/j1?degree=__n__ | rotate J1 into __n__ degree, not yet will it break limit or not | yes
 /move_j/j2?degree=__n__ | same as above with J2 | yes
 /move_j/j3?degree=__n__ | same as above with J3 | yes
 /move_j/j4?degree=__n__ | same as above with J4 | yes
