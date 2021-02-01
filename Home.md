@@ -26,6 +26,8 @@ Command | Description | Status
 /inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number | 
 /calibrate | help/guide on how to use this | 
 /calibrate/all | calibrate all joint and track in 1 go | 
+/calibrate/setrest | set current joint current position as rest position (useful when first run) | 
+
 /calibrate/j1 | calibrate all J1 only | 
 /calibrate/j2 | same as above with J2 | 
 /calibrate/j3 | same as above with J3 | 
