@@ -27,7 +27,6 @@ Command | Description | Status
 /calibrate | help/guide on how to use this | 
 /calibrate/all | calibrate all joint and track in 1 go |  half, dont use, it break
 /calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
-
 /calibrate/j1 | calibrate all J1 only | yes
 /calibrate/j2 | same as above with J2 | yes 
 /calibrate/j3 | same as above with J3 | yes
