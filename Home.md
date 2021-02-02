@@ -37,7 +37,7 @@ Command | Description | Status
 Command | Description | Status
 --- | --- | -- 
 /servo | provide list of available servo in system | dummy
-/servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work
+/servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work, work for any name now
 /move_j | provide guide how to use this api | dummy
 /move_j/j1?degree=__n__ | rotate J1 into __n__ degree | yes
 /move_j/j2?degree=__n__ | same as above with J2 | yes
@@ -67,19 +67,3 @@ Command | Description | Status
 /setting/changepinlabel?device=raspberrypi&pin=__pin__&label=__str__ | same as above, for raspberry pi GPIO pin | 
 /setting/changeservonol?device=arduino&pin=__pin__&servolabel=__servolabel__ | label arduino pin __n__ as servo no  __servolabel__. So that afterward we can give more user friendly name to assign value | 
 /setting/changeservono?device=raspberrypi&pin=__pin__&servolabel=__servolabel__ | same as above, for raspberry pi GPIO pin. | 
-
-# training section
-Command | Description | Status
-| --- | --- | -- |
-/program | provide list of program name | 
-/program/__name__ | use program __name__, it list current program steps | 
-/program/__name__/run?row=<int> | run program name, start from which row, empty will follow default (line 1) | 
-/program/__name__/add  | function to add step into program | 
-/program/__name__/add/armposition?row=n | add current arm position into program, insert into row n. 0 =first, empty = last, return latest program list | 
-/program/__name__/add/wait?value=<int>&row=n | hold how many second | 
-/program/__name__/add/positionstring?str=<string>&row=n | add absolute arm position into program | 
-/program/__name__/add/write/raspberrypi?pin=x&value=<int>&row=n | write signal into io pin | 
-/program/__name__/add/write/arduino?pin=x&value=<int>&row=n | write signal into io pin | 
-/program/__name__/delete?row=n | remove row n. 0 =first, empty = last, return latest program list
-
-
