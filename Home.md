@@ -34,6 +34,7 @@ Command | Description | Status
 /calibrate/j5 | same as above with J5 | yes
 /calibrate/j6 | same as above with J6 | yes
 /calibrate/t1 | calibrate travel trail, however now ar3 no limit switch yet... | 
+/movetorestposition | move arm into rest position | yes
 /servo | provide list of available servo in system | dummy
 /servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work
 /move_j | provide guide how to use this api | dummy
