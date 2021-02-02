@@ -11,7 +11,7 @@ This section move or read the robot arm in real time
 Command | Description | Status
 --- | --- | -- 
 /help | provide some help in string | dummy
-/info	| get list of available information (not actual value)  | dummy
+/info	| get list of available information (not actual value)  | only show 6 joints step and deg
 /info/all | loop for all motor, digital io and return data |
 /info/j1 | get J1 encoder value, and hardware configuration like motor type, current and etc | 
 /info/j2 | same as above with J2 | 
