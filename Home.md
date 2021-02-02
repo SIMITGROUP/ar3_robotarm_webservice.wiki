@@ -24,17 +24,6 @@ Command | Description | Status
 /info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number | 
 /info/raspberrypi | get all pin data type, labels, and value | 
 /inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number | 
-/calibrate | help/guide on how to use this | 
-/calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
-/calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
-/calibrate/j1 | calibrate all J1 only | yes
-/calibrate/j2 | same as above with J2 | yes 
-/calibrate/j3 | same as above with J3 | yes
-/calibrate/j4 | same as above with J4 | yes
-/calibrate/j5 | same as above with J5 | yes
-/calibrate/j6 | same as above with J6 | yes
-/calibrate/t1 | calibrate travel trail, however now ar3 no limit switch yet... | 
-/movetorestposition | move arm into rest position | yes
 /servo | provide list of available servo in system | dummy
 /servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work
 /move_j | provide guide how to use this api | dummy
@@ -59,6 +48,23 @@ Command | Description | Status
 /write/arduino/__pin__?value=__n__ |  write __n__ into  specifc __pin__ (Pin no or pin label, refer setting section) for arduino | 
 /write/raspberrypi |  provide guidance | 
 /write/raspberrypi/__pin__?value=__n__ |  write __n__ into  specifc __pin__ (Pin no or pin label,refer setting section) for raspberry pi | 
+
+# Robot Calibration 
+Command | Description | Status
+--- | --- | -- 
+/calibrate | help/guide on how to use this | 
+/calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
+/calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
+/calibrate/j1 | calibrate all J1 only | yes
+/calibrate/j2 | same as above with J2 | yes 
+/calibrate/j3 | same as above with J3 | yes
+/calibrate/j4 | same as above with J4 | yes
+/calibrate/j5 | same as above with J5 | yes
+/calibrate/j6 | same as above with J6 | yes
+/calibrate/t1 | calibrate travel trail, however now ar3 no limit switch yet... | 
+/movetorestposition | move arm into rest position | yes
+
+
 
 # Setting	
 Here allow us store some setting so our program more user friendly. At the moment we don't provide setting in Teensy. We only allow access io pin at Arduino or Raspberry PI (If you use Pi instead of computer)
