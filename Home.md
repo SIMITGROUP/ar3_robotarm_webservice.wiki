@@ -33,7 +33,7 @@ Command | Description | Status
 /movetorestposition | move arm into rest position | breaked, need fix
 
 
-# Movement
+# Move Motors
 Command | Description | Status
 --- | --- | -- 
 /servo | provide list of available servo in system | dummy
@@ -45,7 +45,13 @@ Command | Description | Status
 /move_j/j4?degree=__n__ | same as above with J4 | yes
 /move_j/j5?degree=__n__ | same as above with J5 | yes
 /move_j/j6?degree=__n__ | same as above with J6 | yes
-/move_j/t1?value=__n__  |  same as above with travel rail (it maybe not make sense and will remove it) |
+/movetrack | provide guidance move travel track into spefic mm | 
+/movetrack/t1?value=__n__ | move T1 __n__ mm | 
+
+# Linear Movement
+I not yet plan how to do linear movement yet
+Command | Description | Status
+--- | --- | -- 
 /move_l | provide guidance on how to use linear movement | 
 /move_l/x?value=__n__ | linear move gripper into axis X in value __n__ mm | 
 /move_l/y?value=__n__ | linear move gripper into axis Y in value __n__ mm | 
@@ -53,8 +59,6 @@ Command | Description | Status
 /move_l/w?value=__n__ | linear move gripper into axis W in value __n__ mm | 
 /move_l/p?value=__n__ | linear move gripper into axis P in value __n__ mm | 
 /move_l/r?value=__n__ | linear move gripper into axis R in value __n__ mm | 
-/movetrack | provide guidance move travel track into spefic mm | 
-/movetrack/t1?value=__n__ | move T1 __n__ mm | 
 
 
 # Setting	
