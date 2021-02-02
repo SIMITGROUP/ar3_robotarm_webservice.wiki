@@ -52,7 +52,7 @@ Command | Description | Status
 # Robot Calibration 
 Command | Description | Status
 --- | --- | -- 
-/calibrate | help/guide on how to use this | 
+/calibrate | help/guide on how to use this | dummy
 /calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
 /calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
 /calibrate/j1 | calibrate all J1 only | yes
