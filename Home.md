@@ -12,14 +12,6 @@ Command | Description | Status
 --- | --- | -- 
 /help | provide some help in string | dummy
 /info	| get list of available information (not actual value)  | only show 6 joints step and deg
-/info/all | loop for all motor, digital io and return data |
-/info/j1 | get J1 encoder value, and hardware configuration like motor type, current and etc | 
-/info/j2 | same as above with J2 | 
-/info/j3 | same as above with J3 | 
-/info/j4 | same as above with J4 | 
-/info/j5 | same as above with J5 | 
-/info/j6 | same as above with J6 | 
-/info/t1 | same as above with with travel rail (if in use) | 
 /info/arduino | get all pin data type, labels, and value | 
 /info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number | 
 /info/raspberrypi | get all pin data type, labels, and value | 
