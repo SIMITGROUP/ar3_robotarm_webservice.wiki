@@ -29,7 +29,7 @@ Command | Description | Status
 /calibrate/j4 | same as above with J4 | yes
 /calibrate/j5 | same as above with J5 | yes
 /calibrate/j6 | same as above with J6 | yes
-/calibratetrack/t1 | calibrate travel track t1 1, as user manual it only set track mm = 0 | done (AR3 only support 1 track)
+/calibratetrack/t1 | calibrate travel track t1 1, as user manual it only set track mm = 0 | yes (AR3 only support 1 track)
 /movetorestposition | move arm into rest position | yes
 
 
