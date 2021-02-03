@@ -39,19 +39,12 @@ Command | Description | Status
 /servo | provide list of available servo in system | dummy
 /servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work, work for any name now
 /move_j | provide guide how to use this api | dummy
-/move_j/j1?degree=__n__ | rotate J1 into __n__ degree | yes
-/move_j/j2?degree=__n__ | same as above with J2 | yes
-/move_j/j3?degree=__n__ | same as above with J3 | yes
-/move_j/j4?degree=__n__ | same as above with J4 | yes
-/move_j/j5?degree=__n__ | same as above with J5 | yes
-/move_j/j6?degree=__n__ | same as above with J6 | yes
-/put_j | provide guide how to use this api |
-/put_j/j1?degree=__n__ | put J1 into absolute __n__ degree |
-/put_j/j2?degree=__n__ | same as above with J2 |
-/put_j/j3?degree=__n__ | same as above with J3 |
-/put_j/j4?degree=__n__ | same as above with J4 |
-/put_j/j5?degree=__n__ | same as above with J5 |
-/put_j/j6?degree=__n__ | same as above with J6 |
+/move_j/j1?movetype=__type__&degree=__n__ | rotate J1 into __n__ degree | yes
+/move_j/j2?movetype=__type__&degree=__n__ | same as above with J2 | yes
+/move_j/j3?movetype=__type__&degree=__n__ | same as above with J3 | yes
+/move_j/j4?movetype=__type__&degree=__n__ | same as above with J4 | yes
+/move_j/j5?movetype=__type__&degree=__n__ | same as above with J5 | yes
+/move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
 /movetrack | provide guidance move travel track into spefic mm | 
 /movetrack/t1?value=__n__ | move T1 __n__ mm | 
 /puttrack | provide guidance put travel track into spefic mm | 
