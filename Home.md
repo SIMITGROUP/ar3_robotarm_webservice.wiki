@@ -29,7 +29,7 @@ Command | Description | Status
 /calibrate/j4 | same as above with J4 | yes
 /calibrate/j5 | same as above with J5 | yes
 /calibrate/j6 | same as above with J6 | yes
-/calibratetrack/t1 | calibrate travel track t1 1, as user manual it only set track mm = 0 | yes (AR3 only support 1 track)
+/calibratetrack/t1 | calibrate travel track t1, as official ARCS it only set track mm = 0 | yes (AR3 only support 1 track)
 /movetorestposition | move arm into rest position | yes
 
 
@@ -48,7 +48,7 @@ Command | Description | Status
 /movetrack | provide guidance move travel track into spefic mm | dummy
 /movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
 /getposition | get whole arm position url format |
-/setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&servo=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
+/setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
 # Linear Movement (Future)
 I not yet plan how to do linear movement yet
