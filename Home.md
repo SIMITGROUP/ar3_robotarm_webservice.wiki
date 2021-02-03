@@ -12,6 +12,7 @@ Command | Description | Status
 --- | --- | -- 
 /help | provide some help in string | dummy
 /info	| get list of available information (not actual value)  | only show 6 joints step and deg, and verify is there arduino and teensy connected
+/getpositionlink | get whole arm position in url format |
 /info/arduino | get all pin data type, labels, and value | future
 /info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number |  future
 /info/raspberrypi | get all pin data type, labels, and value |  future
@@ -47,6 +48,7 @@ Command | Description | Status
 /move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
 /movetrack | provide guidance move travel track into spefic mm | dummy
 /movetrack/t1?mm=__n__&movetype=__type__ | move T1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move | yes
+/setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&servo=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
 # Linear Movement (Future)
 I not yet plan how to do linear movement yet
