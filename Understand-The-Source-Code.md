@@ -45,3 +45,47 @@ def runMyAction(jointname):
     return log.getMsg("OK","Done")
 ```
 3. quit and restart your flask, then you can try browse to `http://localhost:5000/myaction`
+
+
+# How To Add New Hardware Layer Function
+Add hardware layer function break into 2 scenario:
+1. Add function already and supported by ARCS/Teensy (missing function)
+2. Add function doesn't exists, mean you wish to create your own
+
+## Add Missing Function
+It is tricky work but not that difficult to make it. Below is how I do:
+1. open ARCS.py source code, search keyword at ARCS button, like `Calibrate @ Rest Position`, it bring me to line 6651
+2. the `command` attribute tell me `calRobotMid` is the function name to run when user press the button.
+3. search `def calRobotMid`, it bring me to line 5005
+4. read the source code, find actual executable serial command. Something like `command = "LM"...`. I tried extract value
+```
+  command = "LM"+"A"+str(J1StepCur)+"B"+str(J2StepCur)+"C"+str(J3StepCur)+"D"+str(J4StepCur)+"E"+str(J5StepCur)+"F"+str(J6StepCur)+"\n"  
+  print(command)
+```
+5. save and execute ARCS.py from command line, then I can see what is the serial command. 
+6. then we need understand each variable it coming from, where to store it and how to calculate it.
+7. once you proper understand it, you may change Hardware.py, please take note it is OOP file, so you need to familiar how python implement OOP, like Hardware.py use alot of `self`, but function.py not use any
+
+### add function in Hardware.py
+Make dummy function, send dummy command to teensy
+```
+def doMyWork(self,arg1,arg1):
+    command="ZZ01010101" #it not support by teensy, i just give example
+    board = self.ser_teensy  # arduino port use self.ser_arduino
+    return self.writeIO(board,command)
+```
+
+### Use doMyWork in function,py
+```
+def myWork():
+    result = hardware.doMyWork("J1",30)
+    return log.showMsg(result,"do my work done")
+```
+
+### Make doMyWork available in web service
+```
+@app.route('/mywork')
+def runMyWork():
+    result = f.runMyWork()
+    return result  
+```
