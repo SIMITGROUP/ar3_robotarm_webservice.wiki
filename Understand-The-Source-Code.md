@@ -21,9 +21,10 @@ If you wish to make some changes in this web service, you need to understand how
 
 # Program New Web Service
 All webservice we return in json data format. You need to ensure your output match the pattern to maintain consistency. 
+
 **you shall make sure when you run your service, your hand standby at emergency stop button, so you can e-stop it to prevent break something**
 
-1. Edit route.py, add something similar as below:
+1. Edit `route.py`, add something similar as below:
 ```
 @app.route('/myaction/<jointname>')
 def myaction(jointname):
@@ -31,7 +32,7 @@ def myaction(jointname):
     #do something you want
     return result  
 ```
-2. Edit function.py, add `runMyAction`:
+2. Edit `function.py`, add `runMyAction`:
 ```
 # add your function at bottom of code
 def runMyAction(jointname):
@@ -43,3 +44,4 @@ def runMyAction(jointname):
     hardware.goAllJointLimit([1,1,0,0,0,0])
     return log.getMsg("OK","Done")
 ```
+3. quit and restart your flask, then you can try browse to `http://localhost:5000/myaction`
