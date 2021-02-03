@@ -11,7 +11,7 @@ This section move or read the robot arm in real time
 Command | Description | Status
 --- | --- | -- 
 /help | provide some help in string | dummy
-/info	| get list of available information (not actual value)  | only show 6 joints step and deg
+/info	| get list of available information (not actual value)  | only show 6 joints step and deg, and verify is there arduino and teensy connected
 /info/arduino | get all pin data type, labels, and value | 
 /info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number | 
 /info/raspberrypi | get all pin data type, labels, and value | 
