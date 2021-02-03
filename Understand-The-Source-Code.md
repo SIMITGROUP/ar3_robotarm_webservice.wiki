@@ -108,3 +108,9 @@ if(function == "ZZ")
 3. Use Teensy IDE, burn new code into your teensy (Take your own risk)
 4. Do something similar according "Add Missing Function"
 
+
+# Important To Know Before You Code
+1. `function.py` accept jointname (j1/j2/j3/j4/j5/j6) from route.py, `Hardware.py` accept join_no (0,1,2,3,4,5) from function.py
+2. all jointsvalue, servovalues, trackvalue store in Hardware.py attribute, function.py not direct manipulate this value
+3. at the moment, arm speed is hard coded in armsparameter.py, future may change at run time (not now)
+4. I notice firmware in teensy doesn't not block any movement beyond limit switch. It is python side responsibility to validate value whether acceptable range. The limit switch only function under calibration, no more than that. (I not so satisfy firmware not control it, but I not confident to changes Teensy cause I worry it break something)
