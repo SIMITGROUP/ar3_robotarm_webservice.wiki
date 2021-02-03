@@ -49,8 +49,8 @@ def runMyAction(jointname):
 
 # How To Add New Hardware Layer Function
 Add hardware layer function break into 2 scenario:
-1. Add function already and supported by ARCS/Teensy (missing function)
-2. Add function doesn't exists, mean you wish to create your own
+1. Add function already and supported by ARCS/Teensy (Add Missing Function)
+2. Add function doesn't exists, mean you wish to create your own (Add New Function)
 
 ## Add Missing Function
 It is tricky work but not that difficult to make it. Below is how I do:
@@ -66,8 +66,8 @@ It is tricky work but not that difficult to make it. Below is how I do:
 6. then we need understand each variable it coming from, where to store it and how to calculate it.
 7. once you proper understand it, you may change Hardware.py, please take note it is OOP file, so you need to familiar how python implement OOP, like Hardware.py use alot of `self`, but function.py not use any
 
-### add function in Hardware.py
-Make dummy function, send dummy command to teensy
+### Add Function in Hardware Level
+edit Hardware.py, add the last line of code add below code to send dummy command to teensy
 ```
 def doMyWork(self,arg1,arg1):
     command="ZZ01010101" #it not support by teensy, i just give example
@@ -75,7 +75,8 @@ def doMyWork(self,arg1,arg1):
     return self.writeIO(board,command)
 ```
 
-### Use doMyWork in function,py
+### Use doMyWork
+Edit function.py, add following function:
 ```
 def myWork():
     result = hardware.doMyWork("J1",30)
@@ -83,9 +84,27 @@ def myWork():
 ```
 
 ### Make doMyWork available in web service
+edit route.py, add this.
 ```
 @app.route('/mywork')
 def runMyWork():
     result = f.runMyWork()
     return result  
 ```
+### Try new webservice
+1. restart Flask
+2. browse to http://localhost:5000/mywork
+
+
+## Add New Function
+1. it require you to write your code into Teensy, you can refer teensy source code ARCS_teensy_sketch.ino in repository
+2. add the processor you want, something like:
+```
+if(function == "ZZ")
+{
+   //do something you want
+}
+```
+3. Use Teensy IDE, burn new code into your teensy (Take your own risk)
+4. Do something similar according "Add Missing Function"
+
