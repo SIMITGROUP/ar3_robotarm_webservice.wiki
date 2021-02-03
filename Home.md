@@ -12,10 +12,10 @@ Command | Description | Status
 --- | --- | -- 
 /help | provide some help in string | dummy
 /info	| get list of available information (not actual value)  | only show 6 joints step and deg, and verify is there arduino and teensy connected
-/info/arduino | get all pin data type, labels, and value | 
-/info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number | 
-/info/raspberrypi | get all pin data type, labels, and value | 
-/inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number | 
+/info/arduino | get all pin data type, labels, and value | future
+/info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number |  future
+/info/raspberrypi | get all pin data type, labels, and value |  future
+/inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number |  future
 
 # Robot Calibration 
 Command | Description | Status
@@ -45,10 +45,10 @@ Command | Description | Status
 /move_j/j4?movetype=__type__&degree=__n__ | same as above with J4 | yes
 /move_j/j5?movetype=__type__&degree=__n__ | same as above with J5 | yes
 /move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
-/movetrack | provide guidance move travel track into spefic mm | 
-/movetrack/t1?mm=__n__&movetype=__type__ | move T1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move | 
+/movetrack | provide guidance move travel track into spefic mm | dummy
+/movetrack/t1?mm=__n__&movetype=__type__ | move T1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move | yes
 
-# Linear Movement
+# Linear Movement (Future)
 I not yet plan how to do linear movement yet
 Command | Description | Status
 --- | --- | -- 
@@ -61,7 +61,7 @@ Command | Description | Status
 /move_l/r?value=__n__ | linear move gripper into axis R in value __n__ mm | 
 
 
-# Setting	
+# Setting Function (Future)
 Here allow us store some setting so our program more user friendly. At the moment we don't provide setting in Teensy. We only allow access io pin at Arduino or Raspberry PI (If you use Pi instead of computer)
 Command | Description | Status
 | --- | --- | -- |
