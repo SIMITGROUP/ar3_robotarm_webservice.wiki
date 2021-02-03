@@ -45,15 +45,17 @@ Command | Description | Status
 /move_j/j4?degree=__n__ | same as above with J4 | yes
 /move_j/j5?degree=__n__ | same as above with J5 | yes
 /move_j/j6?degree=__n__ | same as above with J6 | yes
-/put_j | provide guide how to use this api | dummy
-/put_j/j1?degree=__n__ | put J1 into absolute __n__ degree | yes
-/put_j/j2?degree=__n__ | same as above with J2 | yes
-/put_j/j3?degree=__n__ | same as above with J3 | yes
-/put_j/j4?degree=__n__ | same as above with J4 | yes
-/put_j/j5?degree=__n__ | same as above with J5 | yes
-/put_j/j6?degree=__n__ | same as above with J6 | yes
+/put_j | provide guide how to use this api |
+/put_j/j1?degree=__n__ | put J1 into absolute __n__ degree |
+/put_j/j2?degree=__n__ | same as above with J2 |
+/put_j/j3?degree=__n__ | same as above with J3 |
+/put_j/j4?degree=__n__ | same as above with J4 |
+/put_j/j5?degree=__n__ | same as above with J5 |
+/put_j/j6?degree=__n__ | same as above with J6 |
 /movetrack | provide guidance move travel track into spefic mm | 
 /movetrack/t1?value=__n__ | move T1 __n__ mm | 
+/puttrack | provide guidance put travel track into spefic mm | 
+/puttrack/t1?value=__n__ | put T1 to absolute __n__ mm | 
 
 # Linear Movement
 I not yet plan how to do linear movement yet
