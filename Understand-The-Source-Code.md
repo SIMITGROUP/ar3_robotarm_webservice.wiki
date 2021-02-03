@@ -19,8 +19,9 @@ If you wish to make some changes in this web service, you need to understand how
 ```
 
 
-#Program New Web Service
-All webservice we return in json data format. You need to ensure your output match the pattern to maintain consistency
+# Program New Web Service
+All webservice we return in json data format. You need to ensure your output match the pattern to maintain consistency. 
+**you shall make sure when you run your service, your hand standby at emergency stop button, so you can e-stop it to prevent break something**
 
 1. Edit route.py, add something similar as below:
 ```
@@ -28,10 +29,11 @@ All webservice we return in json data format. You need to ensure your output mat
 def myaction(jointname):
     result = f.runMyAction(jointname)
     #do something you want
-    return result  #result shall be json STRINGIFY (str), not dictionary type
+    return result  
 ```
 2. Edit function.py, add `runMyAction`:
 ```
+# add your function at bottom of code
 def runMyAction(jointname):
     #do what you want to do, like
     rotateJoint("J1",0,"absolute")
