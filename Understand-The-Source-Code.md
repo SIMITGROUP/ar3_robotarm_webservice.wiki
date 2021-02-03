@@ -16,5 +16,28 @@ If you wish to make some changes in this web service, you need to understand how
            |- log.py # simple log function to console output. nothing much 
            |- setting.py # no use at the moment, may not need this
            |- values.py # i define some important run time variable here. It give default value, when program execute it all change in memory. However, it is good if you want to know the pattern of data
+```
 
+
+#Program New Web Service
+All webservice we return in json data format. You need to ensure your output match the pattern to maintain consistency
+
+1. Edit route.py, add something similar as below:
+```
+@app.route('/myaction/<jointname>')
+def myaction(jointname):
+    result = f.runMyAction(jointname)
+    #do something you want
+    return result  #result shall be json STRINGIFY (str), not dictionary type
+```
+2. Edit function.py, add `runMyAction`:
+```
+def runMyAction(jointname):
+    #do what you want to do, like
+    rotateJoint("J1",0,"absolute")
+    rotateJoint("J2",10,"move")
+    moveTrack("t1", 20, "move"):
+    # you can access hardware layer like below too
+    hardware.goAllJointLimit([1,1,0,0,0,0])
+    return log.getMsg("OK","Done")
 ```
