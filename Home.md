@@ -37,7 +37,7 @@ Command | Description | Status
 Command | Description | Status
 --- | --- | -- 
 /servo | provide list of available servo in system | dummy
-/servo/__servo__?degree=__degree__ | __servo__  is servo label defined in setting. if no degree provide will TRY return servo position, else will set servo position (within 0-180 degree). Servo position won't accurate cause we assume our servo motor no feedback pin  | only 1st servo work, work for any name now
+/servo/__servoname__?value=__value__ | __servoname__  is servo label defined by variable `servosetting` in `include/armparameters.py`. __value__ either is integer 0-180, or string base on position name defined in the same file (example: open=90, close =165)  | yes and tried 1 servo only
 /move_j | provide guide how to use this api | dummy
 /move_j/j1?movetype=__type__&degree=__n__ | depends movetype = 'absolute/move', put J1 into __n__ or rorate __n__  degree | yes
 /move_j/j2?movetype=__type__&degree=__n__ | same as above with J2 | yes
@@ -46,7 +46,7 @@ Command | Description | Status
 /move_j/j5?movetype=__type__&degree=__n__ | same as above with J5 | yes
 /move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
 /movetrack | provide guidance move travel track into spefic mm | dummy
-/movetrack/t1?mm=__n__&movetype=__type__ | move T1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move | yes
+/movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
 /getposition | get whole arm position url format |
 /setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&servo=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
