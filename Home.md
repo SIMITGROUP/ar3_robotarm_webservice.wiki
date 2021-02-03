@@ -30,7 +30,7 @@ Command | Description | Status
 /calibrate/j5 | same as above with J5 | yes
 /calibrate/j6 | same as above with J6 | yes
 /calibrate/t1 | calibrate travel trail, however now ar3 no limit switch yet... | 
-/movetorestposition | move arm into rest position | breaked, need fix
+/movetorestposition | move arm into rest position | yes
 
 
 # Move Motors
