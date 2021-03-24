@@ -44,8 +44,14 @@ curl http://127.0.0.1:5000/servo/gripper1?degree=90
       "settrackhome": {
           "movetrack": { "track1": "@trackhomeposition@" }
       },
+
       "othersubroutine": {
         "movelinear": { "x": 30,"y": 20,"z": 20 },
+        "io":{"pin": 30,"type": "read/write","pintype": "analog/digital","storein": "@para2@"},
+        "case": {
+          "@para2@=1": ["main"],
+          "@para2@ != 1": ["settrackhome"],
+        },
         "callout": {
             "routine1":  {
               "@para1@": "my sample string from parent",
