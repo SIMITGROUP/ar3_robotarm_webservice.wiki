@@ -50,12 +50,7 @@ I not yet plan how to do linear movement yet
 Command | Description | Status
 --- | --- | -- 
 /move_l | provide guidance on how to use linear movement | 
-/move_l/x?value=__n__ | linear move gripper into axis X in value __n__ mm | 
-/move_l/y?value=__n__ | linear move gripper into axis Y in value __n__ mm | 
-/move_l/z?value=__n__ | linear move gripper into axis Z in value __n__ mm | 
-/move_l/w?value=__n__ | linear move gripper into axis W in value __n__ mm | 
-/move_l/p?value=__n__ | linear move gripper into axis P in value __n__ mm | 
-/move_l/r?value=__n__ | linear move gripper into axis R in value __n__ mm | 
+/move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
 
 
 # Setting Function (Future)
