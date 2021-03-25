@@ -62,9 +62,4 @@ Command | Description | Status
 Here allow us store some setting so our program more user friendly. At the moment we don't provide setting in Teensy. We only allow access io pin at Arduino or Raspberry PI (If you use Pi instead of computer)
 Command | Description | Status
 | --- | --- | -- |
-/setting | List available setting type | 
-/setting/changepinlabel | show available type of board and pin to change | 
-/setting/changepinlabel?device=arduino&pin=__pin__&label=__str__ | label arduino pin __n__ as label __str__. So that afterward we can give more user friendly name to assign value  | 
-/setting/changepinlabel?device=raspberrypi&pin=__pin__&label=__str__ | same as above, for raspberry pi GPIO pin | 
-/setting/changeservonol?device=arduino&pin=__pin__&servolabel=__servolabel__ | label arduino pin __n__ as servo no  __servolabel__. So that afterward we can give more user friendly name to assign value | 
-/setting/changeservono?device=raspberrypi&pin=__pin__&servolabel=__servolabel__ | same as above, for raspberry pi GPIO pin. | 
+/setspeed?percent=10 | movement speed from 1-100 | 
