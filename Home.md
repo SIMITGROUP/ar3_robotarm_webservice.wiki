@@ -42,7 +42,7 @@ Command | Description | Status
 /move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
 /movetrack | provide guidance move travel track into spefic mm | dummy
 /movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
-/getposition | get whole arm position url format |
+/getpositionurl | get whole arm position url format |
 /setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
 # Linear Movement (Future)
