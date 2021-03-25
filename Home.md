@@ -10,7 +10,6 @@ Example of execution of `/help`, you can browse to `http://localhost:5000/help`,
 This section move or read the robot arm in real time
 Command | Description | Status
 --- | --- | -- 
-/info	| get list of available information (not actual value)  | only show 6 joints step and deg, and verify is there arduino and teensy connected
 /info| give some joint and motor info | done
 
 # Robot Calibration 
