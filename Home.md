@@ -10,12 +10,8 @@ Example of execution of `/help`, you can browse to `http://localhost:5000/help`,
 This section move or read the robot arm in real time
 Command | Description | Status
 --- | --- | -- 
-/help | provide some help in string | dummy
 /info	| get list of available information (not actual value)  | only show 6 joints step and deg, and verify is there arduino and teensy connected
-/info/arduino | get all pin data type, labels, and value | future
-/info/arduino/__pin__ | get arduino pin __n__ value (pin label or pin no, refer setting section), either true/false, or number |  future
-/info/raspberrypi | get all pin data type, labels, and value |  future
-/inf/raspberrypi/__pin__ | if use raspberry pi, get pi pin __n__ value (pin label or pin no, refer setting section), some pin is true/false, some pin is number |  future
+/info| give some joint and motor info | done
 
 # Robot Calibration 
 Command | Description | Status
