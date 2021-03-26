@@ -23,7 +23,7 @@ GET/POST | /calibratetrack/t1 | calibrate travel track t1, as official ARCS it o
 GET/POST | /movetorestposition | move arm into rest position | yes
 
 
-# Move Motors
+# Movement Control
 Method | Command | Description | Status
 --- | --- | --- | -- 
 GET/POST | /servo | provide list of available servo in system | dummy
