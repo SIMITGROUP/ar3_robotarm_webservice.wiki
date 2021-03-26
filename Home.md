@@ -30,18 +30,14 @@ GET/POST | /servo | provide list of available servo in system | dummy
 GET/POST | /servo/__servoname__?value=__value__ | __servoname__  is servo label defined by variable `servosetting` in `include/armparameters.py`. __value__ either is integer 0-180, or string base on position name defined in the same file (example: open=90, close =165)  | yes and tried 1 servo only
 GET/POST | /move_j | provide guide how to use this api | dummy
 GET/POST | /move_j/j1?movetype=__type__&degree=__n__ | j1-j6, depends movetype = 'absolute/move', put J1 into __n__ or rorate __n__  degree | yes
+GET/POST | /move_l | provide guidance on how to use linear movement | 
+GET/POST | /move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
 
 GET/POST | /movetrack | provide guidance move travel track into spefic mm | dummy
 GET/POST | /movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
 GET/POST | /getpositionurl | get whole arm position url format |
 GET/POST | /setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
-# Linear Movement (Future)
-I not yet plan how to do linear movement yet
-Method | Command | Description | Status
---- | --- | --- | -- 
-GET/POST | /move_l | provide guidance on how to use linear movement | 
-GET/POST | /move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
 
 
 # Setting Function (Future)
