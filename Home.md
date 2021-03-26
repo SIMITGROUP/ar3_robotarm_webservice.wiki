@@ -46,6 +46,7 @@ GET/POST | /move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm rel
 
 # Setting Function (Future)
 Here allow us store some setting so our program more user friendly. At the moment we don't provide setting in Teensy. We only allow access io pin at Arduino or Raspberry PI (If you use Pi instead of computer)
+
 Method | Command | Description | Status
-GET/POST | --- | --- | -- |
+--- | --- | --- | -- |
 GET/POST | /setspeed?percent=10 | movement speed from 1-100 | 
