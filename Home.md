@@ -8,53 +8,44 @@ Example of execution of `/help`, you can browse to `http://localhost:5000/help`,
 # Fetch info
 ---
 This section move or read the robot arm in real time
-Command | Description | Status
---- | --- | -- 
-/info| give some joint and motor info | done
+Method | Command | Description | Status
+--- | --- | --- | -- 
+GET/POST | /info| give some joint and motor info | done
 
 # Robot Calibration 
-Command | Description | Status
---- | --- | -- 
-/calibrate | help/guide on how to use this | dummy
-/calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
-/calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
-/calibrate/j1 | calibrate all J1 only | yes
-/calibrate/j2 | same as above with J2 | yes 
-/calibrate/j3 | same as above with J3 | yes
-/calibrate/j4 | same as above with J4 | yes
-/calibrate/j5 | same as above with J5 | yes
-/calibrate/j6 | same as above with J6 | yes
-/calibratetrack/t1 | calibrate travel track t1, as official ARCS it only set track mm = 0 | yes (AR3 only support 1 track)
-/movetorestposition | move arm into rest position | yes
+Method | Command | Description | Status
+--- | --- | --- | -- 
+GET/POST | /calibrate | help/guide on how to use this | dummy
+GET/POST | /calibrate/all | calibrate all joint in ARCS, it work different with ARCS, use it shall standby your hand for Emergency Stop | yes
+GET/POST | /calibrate/setrest | set current joint current position as rest position (useful when first run) | yes
+GET/POST | /calibrate/j1 | calibrate all j1-j6 only | yes
+GET/POST | /calibratetrack/t1 | calibrate travel track t1, as official ARCS it only set track mm = 0 | yes (AR3 only support 1 track)
+GET/POST | /movetorestposition | move arm into rest position | yes
 
 
 # Move Motors
-Command | Description | Status
---- | --- | -- 
-/servo | provide list of available servo in system | dummy
-/servo/__servoname__?value=__value__ | __servoname__  is servo label defined by variable `servosetting` in `include/armparameters.py`. __value__ either is integer 0-180, or string base on position name defined in the same file (example: open=90, close =165)  | yes and tried 1 servo only
-/move_j | provide guide how to use this api | dummy
-/move_j/j1?movetype=__type__&degree=__n__ | depends movetype = 'absolute/move', put J1 into __n__ or rorate __n__  degree | yes
-/move_j/j2?movetype=__type__&degree=__n__ | same as above with J2 | yes
-/move_j/j3?movetype=__type__&degree=__n__ | same as above with J3 | yes
-/move_j/j4?movetype=__type__&degree=__n__ | same as above with J4 | yes
-/move_j/j5?movetype=__type__&degree=__n__ | same as above with J5 | yes
-/move_j/j6?movetype=__type__&degree=__n__ | same as above with J6 | yes
-/movetrack | provide guidance move travel track into spefic mm | dummy
-/movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
-/getpositionurl | get whole arm position url format |
-/setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
+Method | Command | Description | Status
+--- | --- | --- | -- 
+GET/POST | /servo | provide list of available servo in system | dummy
+GET/POST | /servo/__servoname__?value=__value__ | __servoname__  is servo label defined by variable `servosetting` in `include/armparameters.py`. __value__ either is integer 0-180, or string base on position name defined in the same file (example: open=90, close =165)  | yes and tried 1 servo only
+GET/POST | /move_j | provide guide how to use this api | dummy
+GET/POST | /move_j/j1?movetype=__type__&degree=__n__ | j1-j6, depends movetype = 'absolute/move', put J1 into __n__ or rorate __n__  degree | yes
+
+GET/POST | /movetrack | provide guidance move travel track into spefic mm | dummy
+GET/POST | /movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
+GET/POST | /getpositionurl | get whole arm position url format |
+GET/POST | /setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
 
 # Linear Movement (Future)
 I not yet plan how to do linear movement yet
-Command | Description | Status
---- | --- | -- 
-/move_l | provide guidance on how to use linear movement | 
-/move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
+Method | Command | Description | Status
+--- | --- | --- | -- 
+GET/POST | /move_l | provide guidance on how to use linear movement | 
+GET/POST | /move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
 
 
 # Setting Function (Future)
 Here allow us store some setting so our program more user friendly. At the moment we don't provide setting in Teensy. We only allow access io pin at Arduino or Raspberry PI (If you use Pi instead of computer)
-Command | Description | Status
-| --- | --- | -- |
-/setspeed?percent=10 | movement speed from 1-100 | 
+Method | Command | Description | Status
+GET/POST | --- | --- | -- |
+GET/POST | /setspeed?percent=10 | movement speed from 1-100 | 
