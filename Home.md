@@ -1,7 +1,7 @@
 Welcome to the ar3_robotarm_webservice wiki!
 This project implemented restful api for all robot movement. You just need to call below api with suitable parameter the motor will move by itself.
 
-Example of execution of `/help`, you can browse to `http://localhost:5000/help`, (if you changed your environment, the hostname and port may diff)
+Example of execution `/info`, you can browse to `http://localhost:5000/info`, (if you changed your environment, the hostname and port may diff)
 
 
 
@@ -46,7 +46,7 @@ Method | Command | Description | Status
 GET/POST | /setspeed?percent=10 | movement speed from 1-100 | 
 
 # Server Side Routine
-Routine is json file store series of I/O instruction to manage robot arm activites, it is useful to let robot arm repeat same task, act differently when the signal vary
+Routine is json file store series of I/O instruction to manage robot arm activites, it is useful to let robot arm repeat same task, act differently when the signal vary, Refer [routines](https://github.com/SIMITGROUP/ar3_robotarm_webservice/wiki/Robot-Arm-Routines)
 Method | Command | Description | Status
 --- | --- | --- | -- |
 POST/GET | /routine| Display available routine at server side | 
