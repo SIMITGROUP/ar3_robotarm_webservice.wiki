@@ -11,6 +11,7 @@ This section move or read the robot arm in real time
 Method | Command | Description | Status
 --- | --- | --- | -- 
 GET/POST | /info| give some joint and motor info | done
+GET/POST | /getpositionurl | get whole arm position url format | done
 
 # Robot Calibration 
 Method | Command | Description | Status
@@ -32,12 +33,9 @@ GET/POST | /move_j | provide guide how to use this api | dummy
 GET/POST | /move_j/j1?movetype=__type__&degree=__n__ | j1-j6, depends movetype = 'absolute/move', put J1 into __n__ or rorate __n__  degree | yes
 GET/POST | /move_l | provide guidance on how to use linear movement | 
 GET/POST | /move_l/?x=__x__&y=__y__&z=__z__ | linear move end point x,y,z mm relative from current position | 
-
 GET/POST | /movetrack | provide guidance move travel track into spefic mm | dummy
 GET/POST | /movetrack/t1?mm=__n__&movetype=__type__ | move t1 to absolute __n__ mm or move __n__ mm depends movetype = absolute/move. t1 can change to others name in `arrparameters.py` | yes
-GET/POST | /getpositionurl | get whole arm position url format |
-GET/POST | /setposition?j1=10&j2=10&j3=10&j4=10&j5=10&j6=10&t1=20&gripper1=20|put arm position as given argument, it is fast way to move multiple joint, change servo and travel track distance in time | 
-
+GET/POST | /setposition?j1=10&j2=10&t1=20&gripper1=20| put joints (j1-j6), servo and travel tracks position as given argument in one go | 
 
 
 # Setting Function (Future)
@@ -46,3 +44,13 @@ Here allow us store some setting so our program more user friendly. At the momen
 Method | Command | Description | Status
 --- | --- | --- | -- |
 GET/POST | /setspeed?percent=10 | movement speed from 1-100 | 
+
+# Server Side Routine
+Routine is json file store series of I/O instruction to manage robot arm activites, it is useful to let robot arm repeat same task, act differently when the signal vary
+Method | Command | Description | Status
+--- | --- | --- | -- |
+POST/GET | /routine| Display available routine at server side | 
+PUT | /routine?file=jsonfile | Upload JSON file to create new routine | 
+DELETE | /routine/routine1 | Delete routine1 | 
+POST/GET | /routine/routine1 | get routine1 json content | 
+POST/GET | /routine/routine1/run | execute routine1 | 
