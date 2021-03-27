@@ -45,6 +45,22 @@ Method | Command | Description | Status
 --- | --- | --- | -- |
 GET/POST | /setspeed?percent=10 | movement speed from 1-100 | 
 
+
+
+# Read/Write Digital IO
+---
+Below api allow us read/write digital io from arduino mega in AR3
+Method | Command | Description | Status
+--- | --- | --- | -- 
+GET/POST | /io| give some guidance and list I/O pints| done
+GET/POST | /io/on | list output pins | done
+GET/POST | /io/on/10 | Send on/high to pin 10 | done
+GET/POST | /io/off | list output pins | done
+GET/POST | /io/off/10 | send off/low to pin 10 | done
+GET/POST | /io/read | list input pins | done
+GET/POST | /io/read/30 | read digital signal from pin 30 | done
+
+
 # Server Side Routine
 Routine is json file store series of I/O instruction to manage robot arm activites, it is useful to let robot arm repeat same task, act differently when the signal vary, Refer [routines](https://github.com/SIMITGROUP/ar3_robotarm_webservice/wiki/Robot-Arm-Routines)
 Method | Command | Description | Status
