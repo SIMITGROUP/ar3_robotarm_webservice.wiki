@@ -6,7 +6,6 @@ Example of execution `/info`, you can browse to `http://localhost:5000/info`, (i
 
 
 # Fetch info
----
 This section move or read the robot arm in real time
 Method | Command | Description | Status
 --- | --- | --- | -- 
@@ -48,8 +47,8 @@ GET/POST | /setspeed?percent=10 | movement speed from 1-100 |
 
 
 # Read/Write Digital IO
----
 Below api allow us read/write digital io from arduino mega in AR3
+
 Method | Command | Description | Status
 --- | --- | --- | -- 
 GET/POST | /io| give some guidance and list I/O pints| done
