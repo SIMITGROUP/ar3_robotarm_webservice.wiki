@@ -50,7 +50,10 @@ Routine is json file store series of I/O instruction to manage robot arm activit
 Method | Command | Description | Status
 --- | --- | --- | -- |
 POST/GET | /routine| Display available routine at server side | 
-PUT | /routine?file=jsonfile | Upload JSON file to create new routine | 
-DELETE | /routine/routine1 | Delete routine1 | 
 POST/GET | /routine/routine1 | get routine1 json content | 
 POST/GET | /routine/routine1/run | execute routine1 | 
+POST/GET | /routine/routine1/add?file=yourfile | create new routine routine1 and upload file to match it | 
+POST/GET | /routine/routine1/override?file=yourfile | override routine1 with new file |
+POST/GET | /routine/routine1/delete | Delete routine1 |
+
+
